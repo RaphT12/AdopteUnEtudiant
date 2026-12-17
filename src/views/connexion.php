@@ -38,7 +38,9 @@
             </form>
         </main>
     </div>
-
+<?php
+$hash = password_hash('etudiant01', PASSWORD_DEFAULT);
+echo $hash; ?>
 </div>
 
 <?php
