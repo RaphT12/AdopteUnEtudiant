@@ -1,0 +1,185 @@
+.page-wrapper {
+    max-width: 800px;
+    margin: 0 auto;
+    background-color: var(--fond);
+}
+
+.title-top {
+    font-size: 4rem;
+}
+
+.title-footer {
+    font-size: 4.5rem;
+}
+
+.variant {
+    color: var(--rose);
+}
+
+.container-card {
+    display: block;
+    height: auto;
+    padding: 20px;
+    background-color: var(--bleu);
+}
+
+.card-top {
+    display: flex;
+    justify-content: space-between;
+}
+
+.profilinfo {
+    display: flex;
+    align-items: center;
+    gap: 20px;
+}
+
+.avatar {
+    width: 90px;
+    height: 90px;
+    border-radius: 50%;
+    background-color: var(--turquoise);
+}
+
+.avatar .imgUser{
+    width: 90px;
+    height: 90px;
+    object-fit: cover;
+    border-radius: 100px;
+}
+
+.info {
+    color: var(--blanc);
+    display: flex;
+    flex-direction: column;
+    gap: 5px;
+}
+
+.prenom{
+    font-size: 30px;
+    font-weight: 900;
+}
+
+.edit {
+    width: 35px;
+    height: 35px;
+    border-radius: 50%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    background-color: var(--blanc);
+    color: var(--bleu);
+}
+
+.container-map {
+    display: flex;
+    gap: 10px;
+    padding: 0 1rem;
+}
+
+.option-map{
+    font-size: 17px;
+}
+
+.container-bio,
+.login-section {
+    padding: 30px 40px;
+}
+
+.bio-box {
+    height: 140px;
+    border-radius: 15px;
+    border: 2px solid var(--bleu);
+}
+
+.bio-box p{
+    margin: 10px;
+    width: 90%;
+}
+
+.liens{
+    margin-top: 30px;
+}
+
+.liens a{
+    font-size: 20px;
+}
+
+.dark-divider {
+    padding: 15px 40px;
+    background-color: var(--bleu);
+    color: var(--blanc);
+}
+
+.container-competences,
+.container-projet {
+    display: flex;
+    gap: 20px;
+    padding: 30px 40px;
+    overflow-x: auto;
+}
+
+.competences {
+    flex-shrink: 0;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    padding-left: 30px;
+    padding-right: 30px;
+    height: 55px;
+    background-color: var(--fond);
+    border: 2px solid var(--text-dark);
+    box-shadow: 5px 5px 0 var(--text-dark);
+}
+
+.card {
+    flex-shrink: 0;
+    width: 250px;
+    height: 180px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    background-color: var(--blanc);
+    font-size: 1.4rem;
+    font-weight: 800;
+    object-fit: cover;
+}
+
+.form-group,
+.form-message {
+    display: flex;
+    flex-direction: column;
+    gap: 8px;
+    margin-bottom: 25px;
+    font-weight: 700;
+}
+
+.login-form input,
+.login-form textarea {
+    padding: 10px;
+    border: 2px solid var(--text-dark);
+    border-radius: 10px;
+    box-shadow: 4px 5px 0 var(--turquoise);
+}
+
+.login-form textarea {
+    height: 280px;
+}
+
+.login-form {
+    display: flex;
+    flex-direction: column;
+}
+
+.nav-divider {
+    display: flex;
+    justify-content: space-around;
+    padding: 25px;
+    background-color: var(--bleu);
+}
+
+.nav-divider a {
+    color: var(--blanc);
+    text-decoration: underline;
+}
+

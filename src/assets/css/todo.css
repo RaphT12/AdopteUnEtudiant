@@ -1,0 +1,110 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  width: 100%;
+  min-height: 100vh;
+  background: red;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+ 
+}
+
+.card {
+  width: 80%;
+  max-width: 600px;
+  border: 1px solid rgba(255, 255, 255, 0.3);
+  padding: 40px;
+  background: rgba(255, 255, 255, 0.1);
+  border-radius: 15px;
+  backdrop-filter: blur(10px);
+  box-shadow: 5px 5px 25px rgba(0, 0, 0, 0.2);
+}
+
+h1 {
+  color: white;
+  font-size: 40px;
+  font-weight: bold;
+  text-align: center;
+}
+
+#task {
+  width: 100%;
+  background: rgba(255, 255, 255, 0.1);
+  border: 0;
+  outline: 0;
+  padding: 15px;
+  border-radius: 15px;
+  color: white;
+
+
+}
+
+#task::placeholder {
+  color: rgba(255, 255, 255, 0.6);
+}
+
+.input-container {
+  margin-top: 30px;
+  display: flex;
+  align-items: center;
+  gap: 15px;
+}
+
+#add-task-btn {
+  background: rgba(255, 255, 255, 0.1);
+  border: 0;
+  width: 43px;
+  height: 43px;
+  border-radius: 5px;
+  font-size: 1.6rem;
+  color: rgba(255, 255, 255, 0.6);
+  cursor: pointer;
+}
+
+.todo-container {
+
+  display: flex;
+  justify-content: space-between;
+  background: rgba(255, 255, 255, 0.1);
+  padding: 20px;
+  border-radius: 10px;
+  color: white;
+
+  
+}
+
+#tasks-container {
+  margin-top: 40px;
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+}
+
+.delete-button {
+  color: rgba(255, 255, 255, 0.6);
+  background: transparent;
+  border: 0;
+  font-size: 1rem;
+  font-weight: bold;
+  letter-spacing: 0.2ch;
+  cursor: pointer;
+}
+.add-task-btn {
+ overflow: hidden;
+  cursor: pointer;
+  box-shadow: 0 10px 30px rgba(0, 0, 0, 0.644);
+  transform-style: preserve-3d;
+}
+.add-task-btn:nth-child(1) { transform: rotateY(0deg) translateZ(200px); }
+
+
+@keyframes rotate {
+  0%   { transform: rotateY(0deg); }
+  100% { transform: rotateY(360deg); }
+}
+
